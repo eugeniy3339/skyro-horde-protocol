@@ -140,7 +140,7 @@ GameObject:
   - component: {fileID: 8631608443410280940}
   - component: {fileID: 6355785182901806110}
   - component: {fileID: 3886596861110633472}
-  - component: {fileID: 3239905032264537944}
+  - component: {fileID: 8410903748885905325}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -339,7 +339,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac59c3bdae9eae848aee97544729bbb7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HordeProtocol.Presentation::HordeProtocol.Presentation.CharacterVisualsHandler
---- !u!114 &3239905032264537944
+--- !u!114 &8410903748885905325
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -348,7 +348,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 9197724835941736401}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f24efc388b697bb48819cd1b2b572e15, type: 3}
+  m_Script: {fileID: 11500000, guid: 08b2cdbb666ca3e4d84b9ccee770af60, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.Health
+  m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.EnemyHealth
   maxHealth: 100

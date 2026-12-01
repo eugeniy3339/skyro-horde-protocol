@@ -12,6 +12,18 @@ namespace HordeProtocol.Data
         public IReadOnlyList<WaveEnemyDefenition> EnemiesToSpawn => enemiesToSpawn;
         [SerializeField] private int waveNumber;
         public int WaveNumber => waveNumber;
+        public int TotalEnemiesCount
+        {
+            get
+            {
+                int totalCount = 0;
+                foreach (var waveEnemy in enemiesToSpawn)
+                {
+                    totalCount += waveEnemy.Count;
+                }
+                return totalCount;
+            }
+        }
 
         [Serializable]
         public class WaveEnemyDefenition

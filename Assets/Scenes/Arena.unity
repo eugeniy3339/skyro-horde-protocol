@@ -712,6 +712,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.WavesManager
   waves:
   - {fileID: 11400000, guid: 88be4896cdb06174cbb063982b4a7d42, type: 2}
+  - {fileID: 11400000, guid: 4825c2bcf6d7ada45a2fe9687e5fa083, type: 2}
+  - {fileID: 11400000, guid: 88be4896cdb06174cbb063982b4a7d42, type: 2}
 --- !u!4 &1048010813
 Transform:
   m_ObjectHideFlags: 0

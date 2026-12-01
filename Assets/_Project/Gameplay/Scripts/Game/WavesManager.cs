@@ -11,6 +11,8 @@ namespace HordeProtocol.Gameplay
         private int currentWaveIndex = 0;
         private WaveDefenition currentWave;
 
+        private int curDiedEnemiesCount = 0;
+
         public static event Action<WaveDefenition> onWaveStarted;
 
         private void Awake()
@@ -42,8 +44,26 @@ namespace HordeProtocol.Gameplay
 
         private void StartWave(WaveDefenition wave)
         {
+            curDiedEnemiesCount = 0;
             currentWave = wave;
             onWaveStarted?.Invoke(currentWave);
+        }
+
+        private void OnEnemyDied(Enemy enemy)
+        {
+            curDiedEnemiesCount++;
+            if (curDiedEnemiesCount >= currentWave.TotalEnemiesCount)
+                StartNextWave();
+        }
+
+        private void OnEnable()
+        {
+            EnemyHealth.onEnemyDied += OnEnemyDied;
+        }
+
+        private void OnDisable()
+        {
+            EnemyHealth.onEnemyDied -= OnEnemyDied;
         }
     }
 }

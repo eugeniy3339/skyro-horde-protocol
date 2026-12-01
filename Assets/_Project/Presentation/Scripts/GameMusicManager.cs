@@ -35,7 +35,7 @@ namespace HordeProtocol.Presentation
 
         private void StartMusic(int waveIndex)
         {
-            studioEventEmitter.SetParameter("Wave", waveIndex);
+            RuntimeManager.StudioSystem.setParameterByName("Wave", waveIndex);
         }
 
         private void OnEnable()
