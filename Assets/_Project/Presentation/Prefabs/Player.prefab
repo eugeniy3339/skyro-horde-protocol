@@ -143,6 +143,7 @@ GameObject:
   - component: {fileID: 8704947263726174540}
   - component: {fileID: 2568229781419868469}
   - component: {fileID: 3876536404260783198}
+  - component: {fileID: 4190823716549123001}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -357,3 +358,43 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.PlayerHealth
   maxHealth: 100
+--- !u!114 &4190823716549123001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3939971802650502347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f790a679847e4da09777c1b6485b69fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HordeProtocol.Presentation::HordeProtocol.Presentation.PlayerAudioHandler
+  shootEvent:
+    Guid:
+      Data1: -157822906
+      Data2: 1258432599
+      Data3: 1006945726
+      Data4: -655036000
+    Path: event:/SFX/Player/Shoot
+  dashEvent:
+    Guid:
+      Data1: -919481047
+      Data2: 1268052179
+      Data3: 1108861089
+      Data4: -1971216013
+    Path: event:/SFX/Player/Dash
+  hurtEvent:
+    Guid:
+      Data1: -1961942443
+      Data2: 1333400576
+      Data3: 1951848637
+      Data4: -1714883533
+    Path: event:/SFX/Player/Hurt
+  deathEvent:
+    Guid:
+      Data1: -853117315
+      Data2: 1316721301
+      Data3: -1491125872
+      Data4: 1627572175
+    Path: event:/SFX/Player/Death

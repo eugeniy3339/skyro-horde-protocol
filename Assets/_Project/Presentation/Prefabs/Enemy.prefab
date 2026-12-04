@@ -141,6 +141,7 @@ GameObject:
   - component: {fileID: 6355785182901806110}
   - component: {fileID: 3886596861110633472}
   - component: {fileID: 8410903748885905325}
+  - component: {fileID: 5190823716549123002}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -352,3 +353,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.EnemyHealth
   maxHealth: 100
+--- !u!114 &5190823716549123002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9197724835941736401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa0aa38fa5074949bb406e69b4ba21d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HordeProtocol.Presentation::HordeProtocol.Presentation.EnemyAudioHandler
+  hitEvent:
+    Guid:
+      Data1: -1046694663
+      Data2: 1118990110
+      Data3: 1416129445
+      Data4: 1327547294
+    Path: event:/SFX/Enemy/Hit
+  deathEvent:
+    Guid:
+      Data1: 1217401952
+      Data2: 1190993595
+      Data3: -2064596070
+      Data4: -338184173
+    Path: event:/SFX/Enemy/Death

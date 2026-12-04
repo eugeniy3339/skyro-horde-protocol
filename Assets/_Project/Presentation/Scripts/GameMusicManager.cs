@@ -22,7 +22,6 @@ namespace HordeProtocol.Presentation
             }
 
             Instance = this;
-            DontDestroyOnLoad(gameObject);
 
             studioEventEmitter = GetComponent<StudioEventEmitter>();
             studioEventEmitter.Play();
@@ -38,19 +37,29 @@ namespace HordeProtocol.Presentation
             RuntimeManager.StudioSystem.setParameterByName("Wave", waveIndex);
         }
 
+        private void OnGameOver()
+        {
+            if (studioEventEmitter == null) return;
+            studioEventEmitter.AllowFadeout = true;
+            studioEventEmitter.Stop();
+        }
+
         private void OnEnable()
         {
             WavesManager.onWaveStarted += OnWaveStarted;
+            GameManager.onGameOver += OnGameOver;
         }
 
         private void OnDisable()
         {
             WavesManager.onWaveStarted -= OnWaveStarted;
+            GameManager.onGameOver -= OnGameOver;
         }
 
         private void OnDestroy()
         {
-            studioEventEmitter.Stop();
+            if (studioEventEmitter != null)
+                studioEventEmitter.Stop();
         }
     }
 }

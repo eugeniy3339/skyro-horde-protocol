@@ -681,6 +681,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 858844773}
   m_CullTransparentMesh: 1
+--- !u!1 &886873363 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3939971802650502347, guid: 4a604121cb7541c4088edb7a713591d6, type: 3}
+  m_PrefabInstance: {fileID: 7001510377268745828}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1048010811
 GameObject:
   m_ObjectHideFlags: 0
@@ -713,7 +718,6 @@ MonoBehaviour:
   waves:
   - {fileID: 11400000, guid: 88be4896cdb06174cbb063982b4a7d42, type: 2}
   - {fileID: 11400000, guid: 4825c2bcf6d7ada45a2fe9687e5fa083, type: 2}
-  - {fileID: 11400000, guid: 88be4896cdb06174cbb063982b4a7d42, type: 2}
 --- !u!4 &1048010813
 Transform:
   m_ObjectHideFlags: 0
@@ -1391,7 +1395,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
   nonRigidbodyVelocity: 0
-  attenuationObject: {fileID: 0}
+  attenuationObject: {fileID: 886873363}
 --- !u!114 &1598680429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1605,6 +1609,127 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1950000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1950000002}
+  - component: {fileID: 1950000003}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1950000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1950000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1950000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1950000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 038ee1ed928e47b2b1522c3a93a7999d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HordeProtocol.Presentation::HordeProtocol.Presentation.GameAudioHandler
+  waveStartEvent:
+    Guid:
+      Data1: 2107300951
+      Data2: 1311923587
+      Data3: 191268792
+      Data4: 1256873406
+    Path: event:/Game/WaveStart
+  pauseSnapshot:
+    Guid:
+      Data1: 249887907
+      Data2: 1323953786
+      Data3: 2043183496
+      Data4: 1944040981
+    Path: snapshot:/Pause
+--- !u!1 &1950000011
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1950000012}
+  - component: {fileID: 1950000013}
+  m_Layer: 0
+  m_Name: Ambience
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1950000012
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1950000011}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1950000013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1950000011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 675843715
+      Data2: 1204948230
+      Data3: 1482302388
+      Data4: -1867958072
+    Path: event:/Ambience/Containment
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &7001510377268745828
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1675,3 +1800,5 @@ SceneRoots:
   - {fileID: 1048010813}
   - {fileID: 311249453}
   - {fileID: 1757294160}
+  - {fileID: 1950000002}
+  - {fileID: 1950000012}
