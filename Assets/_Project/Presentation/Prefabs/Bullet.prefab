@@ -235,3 +235,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: HordeProtocol.Gameplay::HordeProtocol.Gameplay.Bullet
   _speed: 15
   _maxLifetime: 3
+  _damage: 100

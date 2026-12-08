@@ -15,6 +15,7 @@ namespace HordeProtocol.Gameplay
 
         [SerializeField] private float maxHealth = 100f;
         private float _ch;
+        public float CurHealth => curHealth;
         private float curHealth
         {
             get { return _ch; }

@@ -13,6 +13,7 @@ namespace HordeProtocol.Gameplay
         private ObjectPull<Bullet> _bulletPool;
         private float _cooldownTimer;
 
+        public event Action onFired;
         public event Action onShootCooldown;
 
         private void Awake()
@@ -46,6 +47,7 @@ namespace HordeProtocol.Gameplay
             bullet.transform.rotation = Quaternion.identity;
             bullet.gameObject.SetActive(true);
             bullet.Launch(dir);
+            onFired?.Invoke();
 
             _cooldownTimer = _shootCooldown;
         }

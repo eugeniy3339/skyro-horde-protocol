@@ -18,12 +18,9 @@ namespace HordeProtocol.Gameplay
             return positions;
         }
 
-        [SerializeField] private WaveDefenition _testWaveDefenition;
-
         private void Awake()
         {
             spawnPositions = GetSpawnPositions();
-            SpawnWave(_testWaveDefenition);
         }
 
         private void SpawnWave(WaveDefenition waveDefenition)
@@ -48,6 +45,22 @@ namespace HordeProtocol.Gameplay
             if (spawnPositions.Length == 0) return transform.position;
             var spawnPoint = spawnPositions[Random.Range(0, spawnPositions.Length)];
             return spawnPoint.position;
+        }
+
+        private void OnWaveStarted(WaveDefenition waveDefenition)
+        {
+            SpawnWave(waveDefenition);
+        }
+
+
+        private void OnEnable()
+        {
+            WavesManager.onWaveStarted += OnWaveStarted;
+        }
+
+        private void OnDisable()
+        {
+            WavesManager.onWaveStarted -= OnWaveStarted;
         }
     }
 }
