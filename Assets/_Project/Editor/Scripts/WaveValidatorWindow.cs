@@ -1,7 +1,8 @@
 using HordeProtocol.Data;
+using HordeProtocol.Tests;
+using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-using HordeProtocol.Tests;
 
 namespace HordeProtocol.Editor
 {
@@ -17,7 +18,13 @@ namespace HordeProtocol.Editor
         {
             if (GUILayout.Button("Validate"))
             {
-                WavesValidator.Validate();
+                if(!WavesValidator.Validate(out List<(string, WaveDefenition)> errorsLogs))
+                {
+                    foreach(var errorsLog in errorsLogs)
+                    {
+                        Debug.LogError(errorsLog.Item1, errorsLog.Item2);
+                    }
+                }
             }
         }
     }
