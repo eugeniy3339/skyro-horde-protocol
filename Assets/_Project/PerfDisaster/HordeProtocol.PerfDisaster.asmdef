@@ -1,0 +1,17 @@
+{
+    "name": "HordeProtocol.PerfDisaster",
+    "rootNamespace": "HordeProtocol.PerfDisaster",
+    "references": [
+        "UnityEngine.UI",
+        "HordeProtocol.Gameplay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
